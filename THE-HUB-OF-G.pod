@@ -1,0 +1,11 @@
+Welcome to the paswordcracker- wiki
+[[C:\Users\K G N Cyber\Downloads\]]
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+
+#+END_QUOTE
+
+#+END_QUOTE
+Code Blocks are similar to blockquote, except that #+BEGIN_EXAMPLE and #+END_EXAMPLE are used.
+
+[[Code Blocks are similar to blockquote, except that #+BEGIN_EXAMPLE and #+END_EXAMPLE are used.]]
